@@ -1,0 +1,275 @@
+{
+  "meta": {
+    "title": "The Pool Keeper, Inc. | Pool & Spa Service in Vero Beach, FL Since 1974",
+    "description": "Family-owned pool and spa cleaning, repairs, equipment service and full pool & deck remodeling in Vero Beach, FL. Serving the Treasure Coast since 1974. Call 772-567-8744.",
+    "keywords": "pool service Vero Beach, pool cleaning Vero Beach, pool repair, pool remodeling, spa cleaning, pool heater repair, Vero Beach pool company",
+    "ogImage": "images/client/gallery-12.jpg",
+    "locale": "en_US"
+  },
+  "brand": {
+    "name": "The Pool Keeper, Inc.",
+    "shortName": "The Pool Keeper",
+    "tagline": "Vero Beach pool care since 1974",
+    "logo": "images/client/poolkeeper-logo.png",
+    "logoAlt": "The Pool Keeper, Inc. — Since 1974",
+    "favicon": "images/client/favicon.png",
+    "since": 1974,
+    "years": "50+"
+  },
+  "contact": {
+    "phoneDisplay": "772-567-8744",
+    "phoneHref": "tel:+17725678744",
+    "whatsappNumber": "17725678744",
+    "email": "thepoolkeeper@yahoo.com",
+    "emailHref": "mailto:thepoolkeeper@yahoo.com",
+    "addressLine1": "2855 7th St. SW",
+    "addressLine2": "Vero Beach, FL 32968",
+    "addressFull": "2855 7th St. SW, Vero Beach, FL 32968",
+    "mapsUrl": "https://www.google.com/maps/dir/?api=1&destination=The+Pool+Keeper,+2855+7th+St+SW,+Vero+Beach,+FL+32968",
+    "hours": [
+      { "day": "Monday – Friday", "time": "8:00 AM – 4:30 PM" },
+      { "day": "Saturday – Sunday", "time": "Closed" }
+    ],
+    "hoursShort": "Mon–Fri 8:00 AM – 4:30 PM",
+    "serviceArea": "Vero Beach & the surrounding Treasure Coast"
+  },
+  "nav": [
+    { "label": "Services", "href": "#services" },
+    { "label": "Our Story", "href": "#story" },
+    { "label": "Gallery", "href": "#gallery" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "hero": {
+    "eyebrow": "Family owned in Vero Beach since 1974",
+    "title": "A cleaner pool.",
+    "titleAccent": "A better backyard.",
+    "subtitle": "Weekly and temporary pool & spa care, repairs, equipment service and full pool-and-deck remodels — handled by the same local family the Treasure Coast has trusted for over 50 years.",
+    "primaryCta": { "label": "Request service", "href": "#contact" },
+    "secondaryCta": { "label": "Call 772-567-8744", "href": "tel:+17725678744" },
+    "image": "images/client/gallery-12.jpg",
+    "imageAlt": "Oceanfront pool maintained by The Pool Keeper in Vero Beach, Florida",
+    "stats": [
+      { "value": "1974", "label": "Family owned since" },
+      { "value": "50+", "label": "Years on the Treasure Coast" },
+      { "value": "Res. & Com.", "label": "Weekly or temporary service" }
+    ]
+  },
+  "marquee": [
+    "Pool & spa cleaning",
+    "Water analysis",
+    "Full remodels",
+    "Filter & heater systems",
+    "Pumps, motors & cleaners",
+    "Residential & commercial"
+  ],
+  "about": {
+    "eyebrow": "Our story",
+    "title": "The same family. The same standard. Since 1974.",
+    "paragraphs": [
+      "The Pool Keeper, Inc. is a family-owned pool service company serving Vero Beach and the surrounding Treasure Coast. For more than five decades our customers have trusted us with the simple promise that their pool will be clean, balanced and ready to enjoy.",
+      "We are a maintenance specialist first — offering year-round and temporary programs, water analysis and real chemical expertise. We also handle full-service repairs and complete remodeling, and we sell, install and service filter systems, heaters, pumps, motors and cleaners.",
+      "Owning a pool should be about fun, family and friends. Our job is to keep it that way."
+    ],
+    "image": "images/client/gallery-09.jpg",
+    "imageAlt": "Infinity-edge oceanfront pool with travertine deck in Vero Beach",
+    "detailImage": "images/client/gallery-03.jpg",
+    "detailAlt": "Close-up of blue mosaic waterline tile and pebble pool finish",
+    "badge": { "value": "50+", "label": "years of local pool care" },
+    "points": [
+      "Family-owned and locally operated in Vero Beach",
+      "Weekly, year-round and temporary maintenance programs",
+      "Residential and commercial properties",
+      "Full repairs, equipment service and complete remodels"
+    ]
+  },
+  "services": {
+    "eyebrow": "What we do",
+    "title": "One local team for everything your pool needs",
+    "intro": "From a weekly clean to a full pool-and-deck remodel, every job is handled by The Pool Keeper — no juggling contractors, no guesswork.",
+    "featured": {
+      "id": "maintenance",
+      "title": "Pool & Spa Cleaning",
+      "kicker": "Maintenance",
+      "description": "Weekly or temporary service for homes, vacation rentals and commercial pools. Skimming, brushing, vacuuming, basket and filter care, water testing and balanced chemistry — every visit.",
+      "bullets": ["Residential & commercial", "Weekly & temporary programs", "Water analysis & chemical care"],
+      "image": "images/client/gallery-02.jpg",
+      "imageAlt": "Resort-style pool with palm trees maintained by The Pool Keeper",
+      "cta": "Start weekly service"
+    },
+    "items": [
+      {
+        "id": "remodel",
+        "title": "Pool & Deck Remodeling",
+        "kicker": "Remodels",
+        "preset": "Pool & deck remodeling",
+        "description": "Full-scale resurfacing, new waterline tile, coping and decking — a complete refresh of the pool you already own.",
+        "icon": "remodel",
+        "cta": "Plan a remodel"
+      },
+      {
+        "id": "repairs",
+        "title": "Pool Repairs",
+        "kicker": "Repairs",
+        "preset": "Pool or spa repair",
+        "description": "Leaks, cracked tiles, valves, lights, skimmers and the everyday problems that keep you out of the water.",
+        "icon": "wrench",
+        "cta": "Request a repair"
+      },
+      {
+        "id": "filters",
+        "title": "Filters & Heating Systems",
+        "kicker": "Equipment",
+        "preset": "Filter or heater service",
+        "description": "We sell, install, maintain and fix complete filter systems and pool heaters for consistent, comfortable water.",
+        "icon": "filter",
+        "cta": "Service my equipment"
+      },
+      {
+        "id": "pumps",
+        "title": "Pumps, Motors & Cleaners",
+        "kicker": "Equipment",
+        "preset": "Pump, motor or cleaner",
+        "description": "Pump and motor replacement plus automatic cleaner installation, maintenance and repair.",
+        "icon": "pump",
+        "cta": "Get equipment help"
+      },
+      {
+        "id": "water",
+        "title": "Water Analysis",
+        "kicker": "Chemistry",
+        "preset": "Water analysis & chemicals",
+        "description": "Accurate testing and honest chemical guidance so your water stays clear, safe and gentle all season.",
+        "icon": "drop",
+        "cta": "Balance my water"
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "How it works",
+    "title": "Simple from the first call",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Tell us what you need",
+        "description": "Choose your service in the request form, or call and talk to a real person at our Vero Beach office."
+      },
+      {
+        "number": "02",
+        "title": "We confirm & schedule",
+        "description": "We reply with availability, a clear scope and pricing — no pressure and no surprises."
+      },
+      {
+        "number": "03",
+        "title": "Enjoy your pool",
+        "description": "Our team shows up, does the work and leaves your water ready for family, friends and weekends."
+      }
+    ]
+  },
+  "gallery": {
+    "eyebrow": "Our work",
+    "title": "Real pools. Real Vero Beach properties.",
+    "intro": "A selection of pools and remodels from our own gallery — the same photos our customers see when they call.",
+    "items": [
+      { "src": "images/client/gallery-09.jpg", "alt": "Oceanfront infinity-edge pool with travertine deck", "caption": "Oceanfront infinity edge" },
+      { "src": "images/client/gallery-12.jpg", "alt": "Large oceanfront commercial pool framed by palm trees", "caption": "Commercial pool care" },
+      { "src": "images/client/gallery-11.jpg", "alt": "Freeform backyard pool with travertine surround", "caption": "Freeform backyard pool" },
+      { "src": "images/client/gallery-02.jpg", "alt": "Resort-style pool with palm trees and lounge chairs", "caption": "Resort-style maintenance" },
+      { "src": "images/client/gallery-05.jpg", "alt": "Crew resurfacing a pool during a remodel", "caption": "Full resurfacing" },
+      { "src": "images/client/gallery-08.jpg", "alt": "Screened pool and spa lit at dusk", "caption": "Spa & pool at dusk" },
+      { "src": "images/client/gallery-01.jpg", "alt": "Clean pool steps with a handrail", "caption": "Weekly cleaning detail" },
+      { "src": "images/client/gallery-03.jpg", "alt": "Blue mosaic waterline tile and pebble finish", "caption": "Tile & finish detail" },
+      { "src": "images/client/gallery-10.jpg", "alt": "Pool remodel in progress with a fresh interior finish", "caption": "Remodel in progress" },
+      { "src": "images/client/gallery-06.jpg", "alt": "Pebble-finish steps in clear blue water", "caption": "Pebble finish steps" },
+      { "src": "images/client/gallery-04.jpg", "alt": "Decorative blue fountain scupper at a pool edge", "caption": "Water feature detail" },
+      { "src": "images/client/gallery-13.jpg", "alt": "Pool lit by an underwater LED light at night", "caption": "LED pool lighting" }
+    ]
+  },
+  "request": {
+    "eyebrow": "Service request",
+    "title": "Tell us what your pool needs",
+    "intro": "Pick a service, add your details, and send it straight to us on WhatsApp — or call the office during business hours. No account, no waiting on a form.",
+    "form": {
+      "serviceLabel": "What can we help with?",
+      "services": [
+        "Weekly pool & spa cleaning",
+        "Temporary / vacation pool service",
+        "Pool or spa repair",
+        "Filter or heater service",
+        "Pump, motor or cleaner",
+        "Water analysis & chemicals",
+        "Pool & deck remodeling",
+        "Something else"
+      ],
+      "nameLabel": "Your name",
+      "namePlaceholder": "First and last name",
+      "phoneLabel": "Phone number",
+      "phonePlaceholder": "(772) 000-0000",
+      "emailLabel": "Email",
+      "emailPlaceholder": "you@email.com",
+      "propertyLabel": "Property type",
+      "propertyOptions": ["Residential", "Commercial", "Vacation rental"],
+      "addressLabel": "Pool address or neighborhood (optional)",
+      "addressPlaceholder": "Street, or the area of Vero Beach",
+      "notesLabel": "Anything we should know?",
+      "notesPlaceholder": "Pool size, current issue, preferred day…",
+      "submitLabel": "Send on WhatsApp",
+      "cardTitle": "Your request details",
+      "formIntro": "Share a few details and we'll follow up with availability and pricing.",
+      "submitHint": "Opens WhatsApp with your message ready to send. Nothing is sent automatically.",
+      "callLabel": "Prefer to talk?",
+      "emailLabel2": "Email us",
+      "copyLabel": "Copy email address",
+      "copiedLabel": "Email copied",
+      "messageIntro": "Hi The Pool Keeper! I'd like to request service.",
+      "messageFooter": "Sent from your website.",
+      "validationName": "Please add your name.",
+      "validationPhone": "Please add a phone number.",
+      "validationService": "Please choose a service."
+    }
+  },
+  "visit": {
+    "eyebrow": "Visit or call",
+    "title": "Locally owned, right here in Vero Beach",
+    "intro": "Our office and shop are on 7th St. SW. Call ahead and we'll make sure the right person is ready for you.",
+    "image": "images/client/map-vero-beach.jpg",
+    "imageAlt": "Map showing The Pool Keeper at 2855 7th St. SW, Vero Beach, Florida",
+    "directionsLabel": "Get directions",
+    "callLabel": "Call the office",
+    "emailLabel": "Send an email",
+    "paymentAlt": "Visa and Mastercard accepted",
+    "paymentImage": "images/client/visa-mastercard.png",
+    "note": "Visa and Mastercard accepted. Proudly serving Vero Beach and the surrounding Treasure Coast."
+  },
+  "footer": {
+    "blurb": "Family-owned pool and spa care, repairs, equipment service and remodeling in Vero Beach, Florida — since 1974.",
+    "columns": [
+      {
+        "title": "Services",
+        "links": [
+          { "label": "Pool & spa cleaning", "href": "#services" },
+          { "label": "Pool repairs", "href": "#services" },
+          { "label": "Filters & heating", "href": "#services" },
+          { "label": "Pool & deck remodeling", "href": "#services" }
+        ]
+      },
+      {
+        "title": "Company",
+        "links": [
+          { "label": "Our story", "href": "#story" },
+          { "label": "Gallery", "href": "#gallery" },
+          { "label": "Service request", "href": "#contact" }
+        ]
+      }
+    ],
+    "legal": "© 2026 The Pool Keeper, Inc. All rights reserved.",
+    "credit": "Serving Vero Beach & the Treasure Coast since 1974."
+  },
+  "ui": {
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "lightboxClose": "Close image",
+    "lightboxPrev": "Previous image",
+    "lightboxNext": "Next image",
+    "loadingError": "We couldn't load the page content. Please call 772-567-8744."
+  }
+}
