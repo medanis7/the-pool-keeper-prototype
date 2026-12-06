@@ -1,16 +1,4 @@
-# Local secrets & tooling
 telegram-bridge.ps1
 .env
-.env.*
 node_modules/
 .wrangler/
-
-# OS / editor
-.DS_Store
-Thumbs.db
-.vscode/
-.idea/
-*.log
-
-# Local scratch
-outreach-email.txt
